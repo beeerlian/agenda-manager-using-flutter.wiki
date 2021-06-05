@@ -20,6 +20,11 @@ Not yet integrated with any database, all changes inside the app will be lost on
 The agenda's date data in this ap using String datatype with dd-MM-yyyy formatting.
 Cannot canceling/undo while deleting agenda.
 
-#UI Look
-![](https://github.com/beeerlian/agenda-manager-using-flutter/blob/Flutters-Repo/berlian_app/assets/images/Sampul.png)
+## UI
+### Mobile
+
+![](https://github.com/beeerlian/agenda-manager-using-flutter/blob/Flutters-Repo/berlian_app/assets/Screenshot/berlian_app_ui/loginM.jpeg)
+![](https://github.com/beeerlian/agenda-manager-using-flutter/blob/Flutters-Repo/berlian_app/assets/Screenshot/berlian_app_ui/mainpage.jpeg)
+![](https://github.com/beeerlian/agenda-manager-using-flutter/blob/Flutters-Repo/berlian_app/assets/Screenshot/berlian_app_ui/addM.jpeg)
+
 
