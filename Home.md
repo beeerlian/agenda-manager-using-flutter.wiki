@@ -23,8 +23,10 @@ Cannot canceling/undo while deleting agenda.
 ## UI
 ### Mobile
 
-![](https://github.com/beeerlian/agenda-manager-using-flutter/blob/Flutters-Repo/berlian_app/assets/Screenshot/berlian_app_ui/loginM.jpeg)
-![](https://github.com/beeerlian/agenda-manager-using-flutter/blob/Flutters-Repo/berlian_app/assets/Screenshot/berlian_app_ui/mainpage.jpeg)
+
+*** ![](https://github.com/beeerlian/agenda-manager-using-flutter/blob/Flutters-Repo/berlian_app/assets/Screenshot/berlian_app_ui/loginM.jpeg)
 ![](https://github.com/beeerlian/agenda-manager-using-flutter/blob/Flutters-Repo/berlian_app/assets/Screenshot/berlian_app_ui/addM.jpeg)
+![](https://github.com/beeerlian/agenda-manager-using-flutter/blob/Flutters-Repo/berlian_app/assets/Screenshot/berlian_app_ui/mainpage.jpeg)
+
 
 
